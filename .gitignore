@@ -27,3 +27,7 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# Pendo build tracking: generated runtime module and private build manifest
+src/pendo-build.js
+.pendo-build/
